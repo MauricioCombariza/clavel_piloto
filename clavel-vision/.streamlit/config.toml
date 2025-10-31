@@ -1,0 +1,4 @@
+# .streamlit/config.toml
+[server]
+# Establece el tamaño máximo del archivo de carga a 1024 MB (1 GB)
+maxUploadSize = 1024

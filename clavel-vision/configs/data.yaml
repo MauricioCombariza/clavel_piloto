@@ -1,0 +1,23 @@
+# Lenguaje: YAML
+# clavel-ml-core/config/data.yaml
+
+# Rutas de los datasets (relativas al archivo config)
+path: ../datasets/clavel_dataset 
+train: images/train
+val: images/val
+
+# Número de clases
+nc: 10
+
+# Nombres de las clases (DEBEN coincidir con los IDs 0-9 usados en LabelImg)
+names:
+  0: Estado_1_Arroz
+  1: Estado_2_Garbanzo
+  2: Estado_3_BotonGrande
+  3: Estado_4_Bola
+  4: Estado_5_BolaGrande
+  5: Estado_6_MostrandoColor
+  6: Estado_7_PuntoCerrado
+  7: Estado_8_PuntoRecto
+  8: Estado_9_Punto1_5
+  9: Estado_10_Cortado

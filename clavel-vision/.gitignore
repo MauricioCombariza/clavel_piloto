@@ -1,0 +1,22 @@
+# Datos grandes
+data/raw/videos/
+data/processed/
+*.mp4
+*.MP4
+
+# Modelos entrenados
+models/trained/*.pt
+models/experiments/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Outputs
+outputs/
+logs/
+
+# Entorno virtual
+venv/
+.env

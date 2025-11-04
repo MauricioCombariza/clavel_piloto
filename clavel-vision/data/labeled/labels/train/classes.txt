@@ -1,6 +1,7 @@
+Estado_7_PuntoCerrado
+Estado_6_MostrandoColor
 Estado_5_BolaGrande
 Estado_4_Bola
 Estado_3_BotonGrande
-Estado_1_Arroz
 Estado_2_Garbanzo
-Estado_6_MostrandoColor
+Estado_1_Arroz
